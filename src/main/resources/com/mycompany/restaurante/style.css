@@ -3,6 +3,13 @@
     src: url('VCR_OSD_MONO_1.001.ttf');
 }
 
+StackPane#j{
+    -fx-background-image: url("Cenario/jogover1.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
 #save{
     -fx-background-color: #424242;
 }
@@ -71,4 +78,42 @@
     -fx-font-family: 'VCR OSD Mono', sans-serif;
     -fx-font-size: 16px;
     -fx-text-fill: black;
+}
+
+VBox#m1{
+    -fx-translate-x: -200;
+    -fx-translate-y: -100px;
+}
+
+VBox#m3{
+    -fx-translate-x: 270;
+    -fx-translate-y: -100px;
+}
+
+VBox#m2{
+    -fx-translate-x: 50;
+    -fx-translate-y: -100px;
+}
+
+.label.perto{
+    -fx-translate-y: 250px;
+    -fx-scale-x: 1.5;
+    -fx-scale-y: 1.5;
+    -fx-text-fill: white;
+}
+
+.label#p1{
+    -fx-translate-x: 300;
+}
+
+.label#t1{
+    -fx-translate-x: 300;
+}
+
+.label#p3{
+    -fx-translate-x: -300;
+}
+
+.label#t3{
+    -fx-translate-x: -300;
 }

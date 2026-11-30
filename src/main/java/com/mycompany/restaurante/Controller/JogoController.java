@@ -105,6 +105,10 @@ public class JogoController {
                 } catch (IOException ex) {
                     System.out.println(ex);
                 }
+            }else if(e.getCode() == KeyCode.Q){
+                Cliente novo = new Cliente(id.nextInt(3)+1, 6, 0, false, pedido());
+                Clientes.cliente.add(novo);
+                clienteImg();
             }
         });
         hora = horaS;
@@ -156,13 +160,13 @@ public class JogoController {
         idC.getKeyFrames().add(
             new KeyFrame(Duration.seconds(10), e -> {
                 if(Clientes.cliente.isEmpty() || Clientes.cliente.size() < 3){
-                    Cliente novo = new Cliente(id.nextInt(8), 6, 0, false, pedido());
+                    Cliente novo = new Cliente(id.nextInt(3)+1, 6, 0, false, pedido());
                     Clientes.cliente.add(novo);
                     clienteImg();
                 }else{
                     for(int i = 0; i < Clientes.cliente.size(); i++){
                         if(Clientes.cliente.get(i) == null){
-                            Cliente novo = new Cliente(id.nextInt(8), 4, 0, false, pedido());
+                            Cliente novo = new Cliente(id.nextInt(3)+1, 4, 0, false, pedido());
                             Clientes.cliente.set(i, novo);
                             clienteImg();
                         }
@@ -302,7 +306,7 @@ public class JogoController {
 
         for (int i = 0; i < Clientes.cliente.size(); i++) {
             Cliente c = Clientes.cliente.get(i);
-            String caminho = "/com/mycompany/restaurante/Monsters/M1.png";
+            String caminho = "/com/mycompany/restaurante/Monsters/M"+c.getId()+".png";
 
             Image img = new Image(getClass().getResource(caminho).toExternalForm());
 
