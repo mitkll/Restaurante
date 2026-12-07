@@ -14,21 +14,21 @@
            fx:controller="com.mycompany.restaurante.Controller.JogoController">
 
     <HBox alignment="CENTER_LEFT" StackPane.alignment="CENTER_LEFT" fx:id="m1">
-        <ImageView fx:id="monstro1" fitHeight="850" preserveRatio="true"/>
+        <ImageView fx:id="monstro1" preserveRatio="true"/>
         <VBox>
             <Label styleClass="perto" fx:id="p1" text=""/>
             <Label styleClass="perto" fx:id="t1" text=""/>
         </VBox>
     </HBox>
     <HBox alignment="CENTER" StackPane.alignment="CENTER" fx:id="m2">
-        <ImageView fx:id="monstro2" fitHeight="850" preserveRatio="true"/>
+        <ImageView fx:id="monstro2" preserveRatio="true"/>
         <VBox>
             <Label styleClass="perto" fx:id="p2" text=""/>
             <Label styleClass="perto" fx:id="t2" text=""/>
         </VBox>
     </HBox>
     <HBox alignment="CENTER_RIGHT" StackPane.alignment="CENTER_RIGHT" fx:id="m3">
-        <ImageView fx:id="monstro3" fitHeight="850" preserveRatio="true"/>
+        <ImageView fx:id="monstro3" preserveRatio="true"/>
         <VBox>
             <Label styleClass="perto" fx:id="p3" text=""/>
             <Label styleClass="perto" fx:id="t3" text=""/>
@@ -48,6 +48,12 @@
         </padding>
         <Button styleClass="basic" fx:id="loja" text="Loja[I]" onAction="#loja"/>
         <Button styleClass="basic" fx:id="sair" text="Sair[ESC]" onAction="#sair"/>
+    </HBox>
+    <HBox alignment="BOTTOM_LEFT" spacing="10.0">
+        <padding>
+            <Insets top="10.0" right="20.0" bottom="20.0" left="10.0"/>
+        </padding>
+        <ImageView><image><Image URL="@/Ingredientes/I1"/></image></ImageView>
     </HBox>
 
 </StackPane>

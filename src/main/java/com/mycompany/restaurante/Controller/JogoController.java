@@ -317,6 +317,18 @@ public class JogoController {
                     for (Receitas pedido : c.getPedido()) {
                         p1.setText(pedido.getReceita()+" ");
                     }
+                    switch(caminho){
+                        case "/com/mycompany/restaurante/Monsters/M1.png":
+                            monstro1.setFitWidth(1000);
+                            monstro1.setStyle("-fx-translate-y: -100px;");
+                            break;
+                        case "/com/mycompany/restaurante/Monsters/M2.png":
+                            monstro1.setFitWidth(550);
+                            break;
+                        case "/com/mycompany/restaurante/Monsters/M3.png":
+                            monstro1.setFitWidth(800);
+                            break;
+                    }
                     break;
 
                 case 1:
@@ -325,12 +337,36 @@ public class JogoController {
                     for (Receitas pedido : c.getPedido()) {
                         p2.setText(pedido.getReceita()+" ");
                     }
+                    switch(caminho){
+                        case "/com/mycompany/restaurante/Monsters/M1.png":
+                            monstro2.setFitWidth(1000);
+                            monstro2.setStyle("-fx-translate-y: -100px;");
+                            break;
+                        case "/com/mycompany/restaurante/Monsters/M2.png":
+                            monstro2.setFitWidth(550);
+                            break;
+                        case "/com/mycompany/restaurante/Monsters/M3.png":
+                            monstro2.setFitWidth(800);
+                            break;
+                    }
                     break;
                 case 2:
                     monstro3.setImage(img);
                     t3.setText(String.valueOf(c.getTempo()));
                     for (Receitas pedido : c.getPedido()) {
                         p3.setText(pedido.getReceita()+" ");
+                    }
+                    switch(caminho){
+                        case "/com/mycompany/restaurante/Monsters/M1.png":
+                            monstro3.setFitWidth(1000);
+                            monstro3.setStyle("-fx-translate-y: -100px;");
+                            break;
+                        case "/com/mycompany/restaurante/Monsters/M2.png":
+                            monstro3.setFitWidth(550);
+                            break;
+                        case "/com/mycompany/restaurante/Monsters/M3.png":
+                            monstro3.setFitWidth(800);
+                            break;
                     }
                     break;
             }
