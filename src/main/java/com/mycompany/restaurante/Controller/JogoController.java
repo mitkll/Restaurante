@@ -33,7 +33,9 @@ import javafx.util.Duration;
 public class JogoController {
     @FXML private Label h, d, p1, p2, p3, t1, t2, t3;
     @FXML private StackPane j;
+    @FXML private VBox pp1, pp2, pp3;
     @FXML private ImageView monstro1, monstro2, monstro3;
+    @FXML private ImageView i1, i2, i3, i4, i5, i6, i7, i8, i9, i10, i11, i12, i13, i14, i15;
     
     SaveC sc = new SaveC();
     public static LocalTime horaS  = LocalTime.of(22,0);
@@ -319,14 +321,22 @@ public class JogoController {
                     }
                     switch(caminho){
                         case "/com/mycompany/restaurante/Monsters/M1.png":
-                            monstro1.setFitWidth(1000);
-                            monstro1.setStyle("-fx-translate-y: -100px;");
+                            monstro1.setFitWidth(800);
+                            monstro1.setStyle("-fx-translate-y: 50px;");
+                            pp1.setStyle("-fx-translate-x: -400px;"
+                                    + "-fx-translate-y: -100px");
                             break;
                         case "/com/mycompany/restaurante/Monsters/M2.png":
                             monstro1.setFitWidth(550);
+                            monstro1.setStyle("-fx-translate-y: -195px;");
+                            pp1.setStyle("-fx-translate-x: -360px;"
+                                    + "-fx-translate-y: 100px");
                             break;
                         case "/com/mycompany/restaurante/Monsters/M3.png":
-                            monstro1.setFitWidth(800);
+                            monstro1.setFitWidth(500);
+                            monstro1.setStyle("-fx-translate-y: -50px;");
+                            pp1.setStyle("-fx-translate-x: -400px;"
+                                    + "-fx-translate-y: -150px");
                             break;
                     }
                     break;
@@ -339,14 +349,22 @@ public class JogoController {
                     }
                     switch(caminho){
                         case "/com/mycompany/restaurante/Monsters/M1.png":
-                            monstro2.setFitWidth(1000);
-                            monstro2.setStyle("-fx-translate-y: -100px;");
+                            monstro2.setFitWidth(800);
+                            monstro2.setStyle("-fx-translate-y: 50px;");
+                            pp2.setStyle("-fx-translate-x: -400px;"
+                                    + "-fx-translate-y: -100px");
                             break;
                         case "/com/mycompany/restaurante/Monsters/M2.png":
                             monstro2.setFitWidth(550);
+                            monstro2.setStyle("-fx-translate-y: -195px;");
+                            pp2.setStyle("-fx-translate-x: -360px;"
+                                    + "-fx-translate-y: 100px");
                             break;
                         case "/com/mycompany/restaurante/Monsters/M3.png":
-                            monstro2.setFitWidth(800);
+                            monstro2.setFitWidth(500);
+                            monstro2.setStyle("-fx-translate-y: -50px;");
+                            pp2.setStyle("-fx-translate-x: -400px;"
+                                    + "-fx-translate-y: -170px");
                             break;
                     }
                     break;
@@ -358,18 +376,38 @@ public class JogoController {
                     }
                     switch(caminho){
                         case "/com/mycompany/restaurante/Monsters/M1.png":
-                            monstro3.setFitWidth(1000);
-                            monstro3.setStyle("-fx-translate-y: -100px;");
+                            monstro3.setFitWidth(800);
+                            monstro3.setStyle("-fx-translate-y: 50px;");
+                            pp3.setStyle("-fx-translate-x: -400px;"
+                                    + "-fx-translate-y: -100px");
                             break;
                         case "/com/mycompany/restaurante/Monsters/M2.png":
                             monstro3.setFitWidth(550);
+                            monstro3.setStyle("-fx-translate-y: -195px;");
+                            pp3.setStyle("-fx-translate-x: -360px;"
+                                    + "-fx-translate-y: 100px");
                             break;
                         case "/com/mycompany/restaurante/Monsters/M3.png":
-                            monstro3.setFitWidth(800);
+                            monstro3.setFitWidth(500);
+                            monstro3.setStyle("-fx-translate-y: -50px;");
+                            pp3.setStyle("-fx-translate-x: -400px;"
+                                    + "-fx-translate-y: -170px");
                             break;
                     }
                     break;
             }
+        }
+    }
+    
+    @FXML
+    private void addIng(){
+        
+    }
+    
+    @FXML
+    private void ingrediente(){
+        switch(save.getUpgrades()){
+            case L1:
         }
     }
 }

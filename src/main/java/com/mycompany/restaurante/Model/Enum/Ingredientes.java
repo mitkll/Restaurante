@@ -7,17 +7,16 @@ public enum Ingredientes
     I3("CÉREBRO"),
     I4("CINZA"),
     I5("ESPONJA"),
-    I6("FOLHA_SECA"),
-    I7("FRUTA_PODRE"),
-    I8("OLHO"),
-    I9("OVÁRIO"),
-    I10("QUEIJO_MOFADO"),
-    I11("RATO"),
-    I12("SANGUE"),
-    I13("SAGUESSUGA"),
-    I14("SAPO_PEÇONHENTO"),
-    I15("TESTÍCULO"),
-    I16("VIDRO");
+    I6("QUEIJO_MOFADO"),
+    I7("OLHO"),
+    I8("SANGUE"),
+    I9("FOLHA_SECA"),
+    I10("FRUTA_PODRE"),
+    I11("TESTÍCULO"),
+    I12("VIDRO"),
+    I13("RATO"),
+    I14("SAGUESSUGA"),
+    I15("SAPO_PEÇONHENTO");
     
     private String ingrediente;
     

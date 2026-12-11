@@ -12,35 +12,29 @@
            fx:id="j"
            stylesheets="@style.css"
            fx:controller="com.mycompany.restaurante.Controller.JogoController">
-
+    
     <HBox alignment="CENTER_LEFT" StackPane.alignment="CENTER_LEFT" fx:id="m1">
         <ImageView fx:id="monstro1" preserveRatio="true"/>
-        <VBox>
+        <VBox fx:id="pp1">
             <Label styleClass="perto" fx:id="p1" text=""/>
             <Label styleClass="perto" fx:id="t1" text=""/>
         </VBox>
     </HBox>
+    
     <HBox alignment="CENTER" StackPane.alignment="CENTER" fx:id="m2">
         <ImageView fx:id="monstro2" preserveRatio="true"/>
-        <VBox>
+        <VBox fx:id="pp2">
             <Label styleClass="perto" fx:id="p2" text=""/>
             <Label styleClass="perto" fx:id="t2" text=""/>
         </VBox>
     </HBox>
     <HBox alignment="CENTER_RIGHT" StackPane.alignment="CENTER_RIGHT" fx:id="m3">
         <ImageView fx:id="monstro3" preserveRatio="true"/>
-        <VBox>
+        <VBox fx:id="pp3">
             <Label styleClass="perto" fx:id="p3" text=""/>
             <Label styleClass="perto" fx:id="t3" text=""/>
         </VBox>
     </HBox>
-    <VBox fx:id="jogo" alignment="TOP_CENTER" spacing="5.0">
-        <padding>
-            <Insets top="20.0" right="20.0" bottom="20.0" left="20.0"/>
-        </padding>
-        <Label fx:id="h" text="00:00"/>
-        <Label fx:id="d" text="1"/>
-    </VBox>
     
     <HBox alignment="BOTTOM_RIGHT" spacing="10.0">
         <padding>
@@ -49,11 +43,36 @@
         <Button styleClass="basic" fx:id="loja" text="Loja[I]" onAction="#loja"/>
         <Button styleClass="basic" fx:id="sair" text="Sair[ESC]" onAction="#sair"/>
     </HBox>
-    <HBox alignment="BOTTOM_LEFT" spacing="10.0">
+    
+    <HBox fx:id="inventario" alignment="BOTTOM_LEFT" spacing="6.0"
+      StackPane.alignment="BOTTOM_LEFT">
         <padding>
-            <Insets top="10.0" right="20.0" bottom="20.0" left="10.0"/>
+            <Insets top="0" right="10" bottom="18" left="18"/>
         </padding>
-        <ImageView><image><Image URL="@/Ingredientes/I1"/></image></ImageView>
+
+        <ImageView fx:id="i1"  styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i2"  styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i3"  styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i4"  styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i5"  styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i6"  styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i7"  styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i8"  styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i9"  styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i10" styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i11" styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i12" styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i13" styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i14" styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
+        <ImageView fx:id="i15" styleClass="inv" fitWidth="48" fitHeight="48" preserveRatio="true" pickOnBounds="true" onMouseClicked="#addIng" style="-fx-cursor: hand"/>
     </HBox>
+    
+    <VBox fx:id="jogo" alignment="TOP_CENTER" spacing="5.0">
+        <padding>
+            <Insets top="20.0" right="20.0" bottom="20.0" left="20.0"/>
+        </padding>
+        <Label styleClass="hora" fx:id="h" text="00:00"/>
+        <Label styleClass="hora" fx:id="d" text="1"/>
+    </VBox>
 
 </StackPane>

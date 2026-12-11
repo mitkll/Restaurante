@@ -3,6 +3,10 @@
     src: url('VCR_OSD_MONO_1.001.ttf');
 }
 
+/*.inv{
+    -fx-opacity: 0;
+}*/
+
 StackPane#j{
     -fx-background-image: url("Cenario/jogover1.png");
     -fx-background-size: cover;
@@ -97,12 +101,18 @@ VBox#m2{
 
 .label.perto{
     -fx-translate-y: 250px;
-    -fx-scale-x: 1.5;
-    -fx-scale-y: 1.5;
+    -fx-scale-x: 1.7;
+    -fx-scale-y: 1.7;
     -fx-text-fill: white;
 }
 
-.label#p1{
+.label.hora{
+    -fx-scale-x: 1.7;
+    -fx-scale-y: 1.7;
+    -fx-text-fill: white;
+}
+
+/*.label#p1{
     -fx-translate-x: 300;
 }
 
@@ -116,4 +126,4 @@ VBox#m2{
 
 .label#t3{
     -fx-translate-x: -300;
-}
+}*/
